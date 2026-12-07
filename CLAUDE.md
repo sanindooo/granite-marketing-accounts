@@ -4,6 +4,10 @@
 
 You operate within a 3-layer architecture that separates concerns to maximize reliability. LLMs are probabilistic, whereas most business logic is deterministic and requires consistency. This system fixes that mismatch.
 
+## External systems
+
+Inboxes, banks, fiscal year, Keychain entry names and credential availability: see `docs/external-systems.md`. Never put credential values in the repo.
+
 ## The 3-Layer Architecture
 
 **Layer 1: Directive (What to do)**
